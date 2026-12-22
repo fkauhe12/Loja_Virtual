@@ -1,20 +1,17 @@
-# Loja de moda — frontend demonstrativo
+# G.M Multimarcas e Acessórios
 
-Frontend de e-commerce em React e Vite, responsivo para celular, tablet e desktop. O nome provisório, a logo, os canais de contato e o comunicado do topo ficam centralizados em `src/config/store.js`.
+Frontend de e-commerce em React e Vite para roupas e acessórios, com layout responsivo para celular, tablet e desktop.
 
-## Requisitos
-
-- Node.js 20.19+ ou 22.12+
-- npm
-
-## Executar
+## Executar localmente
 
 ```bash
 npm install
 npm run dev
 ```
 
-Para validar a versão de produção:
+Abra o endereço mostrado pelo Vite. O padrão costuma ser `http://localhost:5173`.
+
+Para gerar a versão de produção:
 
 ```bash
 npm run build
@@ -23,36 +20,44 @@ npm run preview
 
 ## Rotas
 
-- `/` — página inicial, categorias, vitrines e conteúdo editorial
-- `/colecao` — busca, filtros por categoria e ordenação por preço
-- `/produto/:id` — detalhes, variação/tamanho e produtos relacionados
-- `/sacola` — itens, quantidades, subtotal e consulta pelo WhatsApp
-- `/sobre`, `/contato`, `/politicas` e `/faq` — páginas institucionais
+- `/` — página inicial e vitrines de produtos.
+- `/colecao` — catálogo, busca, filtros e ordenação.
+- `/produto/:id` — detalhes, variação e produtos relacionados.
+- `/sacola` — itens, quantidades e subtotal.
+- `/sobre`, `/contato`, `/politicas` e `/faq` — páginas institucionais.
+- `/admin` — tela de acesso e painel administrativo.
 
-## Funcionalidades locais
+## Prévia do painel
 
-- Menu mobile, busca e painel lateral da sacola.
-- Sacola persistida em `localStorage`; é possível adicionar, alterar quantidades e remover produtos.
-- Filtros e ordenação do catálogo.
-- Newsletter com validação local e mensagem que informa que o envio não está integrado.
-- Links de contato e consulta de pedido pelo WhatsApp.
-- Título e descrição atualizados por rota.
+Com `npm run dev`, abra `http://localhost:5173/admin` (ou a porta informada pelo Vite) e clique em **Abrir prévia do painel**. Não há usuário ou senha para essa prévia.
 
-O site não processa pagamento, não confirma pedidos, não consulta estoque e não envia inscrições da newsletter. O catálogo e as imagens atuais são demonstrativos. Revise as políticas e os dados de contato antes de publicar.
+O painel demonstra cadastro, edição e remoção em memória usando exemplos de roupas masculinas. As mudanças não são persistidas e os dados voltam ao estado inicial quando a página é recarregada. A tela de acesso não autentica ninguém.
 
-## Preparação para integração futura
+## O que já funciona no frontend
 
-- `src/config/store.js`: nome, logo, contato e identidade pública da loja.
-- `src/data/products.js`: catálogo demonstrativo separado da interface.
-- `src/services/api.js`: ponto único para futuras requisições.
-- `src/hooks/useCart.jsx`: estado e persistência local da sacola.
-- `src/components/`, `src/layouts/` e `src/pages/`: interface separada por responsabilidade.
-- `src/styles/`: tokens, base, cabeçalho, vitrine, páginas e regras responsivas.
+- Menu responsivo, busca e painel lateral da sacola.
+- Sacola persistida localmente no navegador, com inclusão, alteração de quantidades e remoção.
+- Filtros por público e categoria, busca e ordenação do catálogo.
+- Newsletter com validação local e confirmação que informa que o envio não está integrado.
+- Páginas institucionais, textos alternativos e metadados de rota.
+- Prévia administrativa com formulário de produtos e estado temporário em memória.
 
-## Configurar a loja
+O catálogo, preços e imagens da loja são exemplos. Pagamento, pedidos, estoque remoto e envio da newsletter não estão conectados.
 
-Edite `src/config/store.js` para ajustar `name`, `tagline`, `logoUrl`, `logoAlt`, `announcement`, `whatsappNumber`, `email`, `serviceHours`, `instagram` e `address`. `VITE_STORE_NAME` e `VITE_WHATSAPP_NUMBER` também podem ser definidos no ambiente.
+## Preparação para integração
 
-Para usar uma logo, configure `logoUrl` com um caminho como `/images/logo.svg` e coloque o arquivo em `public/images/`. A imagem usa proporção preservada e `object-fit: contain`.
+- `src/config/store.js` centraliza marca e dados de contato.
+- `public/images/gm-multimarcas-logo.svg` guarda a logo vetorial configurada no cabeçalho e no rodapé.
+- `src/data/products.js` guarda o catálogo demonstrativo da loja.
+- `src/data/adminDemoProducts.js` guarda apenas os exemplos temporários mostrados no painel.
+- `src/services/api.js` concentra as futuras requisições do frontend.
+- `api/` e `server/` contêm uma base inicial de funções para futura conexão de sessão administrativa e catálogo. O login ainda não deve ser tratado como disponível enquanto o banco, variáveis e ambiente de hospedagem não forem definidos e configurados.
+- `src/hooks/useCatalog.js` consulta o catálogo da API e usa os exemplos locais enquanto ela não está conectada.
 
-As fotos de demonstração usam URLs remotas do Unsplash. Substitua-as por imagens autorizadas da loja antes de publicar.
+Quando o banco e a hospedagem forem decididos, será necessário ligar os formulários às operações do servidor, configurar credenciais e validar a autenticação antes de usar o painel com dados reais.
+
+## Configurar marca e contato
+
+Edite `src/config/store.js` para ajustar nome, logo, descrição, WhatsApp, e-mail, horário e endereço. A logo deve ser colocada em `public/images/` e referenciada por um caminho como `/images/logo.svg`. Ela mantém proporção com `object-fit: contain`.
+
+As informações de WhatsApp, e-mail e atendimento não estão definidas. Preencha as respectivas variáveis de ambiente antes de publicar os links de contato.

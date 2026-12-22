@@ -1,15 +1,15 @@
 :root {
   font-family: 'DM Sans', sans-serif;
-  color: #302b28;
+  color: #253845;
   background: #fff;
   font-synthesis: none;
   text-rendering: optimizeLegibility;
-  --ink: #302b28;
-  --muted: #77716d;
-  --rose: #c99d8c;
-  --rose-dark: #a87b69;
-  --cream: #f8f4f1;
-  --line: #e9e4e0;
+  --ink: #253845;
+  --muted: #69777e;
+  --accent: #a98b59;
+  --accent-dark: #6a5535;
+  --cream: #f6f3ed;
+  --line: #e3dfd6;
   --green: #398947;
   --serif: 'Playfair Display', Georgia, serif;
   --sans: 'DM Sans', Arial, sans-serif;

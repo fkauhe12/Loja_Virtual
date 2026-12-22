@@ -5,9 +5,11 @@ import Collection from './pages/Collection'
 import Product from './pages/Product'
 import Cart from './pages/Cart'
 import { Policies, About, Contact, FAQ } from './pages/Info'
+import Admin from './pages/Admin'
 
 export default function App() {
   return <Routes>
+    <Route path="/admin" element={<Admin/>}/>
     <Route element={<SiteLayout/>}>
       <Route path="/" element={<Home/>}/>
       <Route path="/colecao" element={<Collection/>}/>

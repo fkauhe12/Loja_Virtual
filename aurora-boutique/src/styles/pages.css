@@ -25,12 +25,42 @@
   min-height: 50vh;
 }
 
+.catalog-notice {
+  margin: 0 0 20px;
+  border-left: 3px solid var(--accent);
+  padding: 11px 13px;
+  color: var(--muted);
+  background: var(--cream);
+  font-size: 11px;
+  line-height: 1.55;
+}
+
 .collection-tools {
   display: flex;
   align-items: flex-start;
   flex-direction: column;
   gap: 13px;
   margin-bottom: 20px;
+}
+
+.filter-groups {
+  display: grid;
+  min-width: 0;
+  gap: 12px;
+}
+
+.filter-group {
+  min-width: 0;
+  border: 0;
+  margin: 0;
+  padding: 0;
+}
+
+.filter-group legend {
+  margin-bottom: 6px;
+  color: var(--muted);
+  font-size: 11px;
+  font-weight: 600;
 }
 
 .filter-pills {
@@ -55,7 +85,7 @@
 }
 
 .filter-pills button:hover {
-  border-color: var(--rose-dark);
+  border-color: var(--accent-dark);
 }
 
 .filter-pills button.active {
@@ -171,6 +201,11 @@
   font-size: 13px;
 }
 
+.detail-price-block > .price-note {
+  color: var(--muted);
+  font-size: 11px;
+}
+
 .detail-price-block .pix-note {
   margin: 0;
 }
@@ -258,7 +293,7 @@
 
 .field-hint {
   margin: 9px 0 0;
-  color: var(--rose-dark);
+  color: var(--accent-dark);
   font-size: 11px;
 }
 
@@ -407,7 +442,7 @@
 .policy-note {
   margin-bottom: 30px;
   padding: 16px 20px;
-  color: #78685f;
+  color: #6b6f6f;
   background: var(--cream);
   font-size: 12px;
   line-height: 1.7;
@@ -439,7 +474,7 @@
 }
 
 .info-contact a {
-  color: var(--rose-dark);
+  color: var(--accent-dark);
   text-decoration: underline;
   text-underline-offset: 3px;
 }

@@ -55,7 +55,7 @@ svg {
 }
 
 :focus-visible {
-  outline: 2px solid var(--rose-dark);
+  outline: 2px solid var(--accent-dark);
   outline-offset: 3px;
 }
 
@@ -84,7 +84,7 @@ main {
 
 .eyebrow {
   margin: 0 0 13px;
-  color: var(--rose-dark);
+  color: var(--accent-dark);
   font-size: 10px;
   font-weight: 600;
   letter-spacing: .17em;
@@ -119,11 +119,11 @@ main {
 
 .button-dark {
   color: #fff;
-  background: var(--rose);
+  background: var(--accent);
 }
 
 .button-dark:hover:not(:disabled) {
-  background: var(--rose-dark);
+  background: var(--accent-dark);
 }
 
 .button-green {
@@ -136,9 +136,9 @@ main {
 }
 
 .button-outline {
-  color: var(--rose-dark);
+  color: var(--accent-dark);
   background: #fff;
-  border-color: var(--rose-dark);
+  border-color: var(--accent-dark);
 }
 
 .text-link {
@@ -146,7 +146,7 @@ main {
   min-height: 30px;
   align-items: center;
   gap: 8px;
-  border-bottom: 1px solid var(--rose);
+  border-bottom: 1px solid var(--accent);
   padding: 0 0 5px;
   font-size: 11px;
   font-weight: 600;
@@ -205,7 +205,7 @@ main {
 }
 
 .empty-state > svg {
-  color: var(--rose-dark);
+  color: var(--accent-dark);
 }
 
 @media (prefers-reduced-motion: reduce) {

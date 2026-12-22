@@ -1,7 +1,8 @@
 .site-header {
   position: relative;
   z-index: 20;
-  background: #fff;
+  background: linear-gradient(180deg, #fbfaf7 0%, var(--cream) 100%);
+  box-shadow: 0 1px 0 rgb(37 56 69 / 7%);
 }
 
 .announcement {
@@ -10,8 +11,9 @@
   place-items: center;
   padding: 7px 16px;
   color: #fff;
-  background: var(--rose);
+  background: var(--ink);
   font-size: 11px;
+  font-weight: 500;
   letter-spacing: .025em;
   text-align: center;
 }
@@ -19,7 +21,7 @@
 .header-main {
   display: grid;
   width: min(100%, 1480px);
-  min-height: 61px;
+  min-height: 78px;
   grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
   align-items: center;
   gap: 4px;
@@ -44,7 +46,7 @@
   min-width: 0;
   align-items: center;
   justify-content: center;
-  color: #937656;
+  color: #6a5535;
   text-align: center;
 }
 
@@ -62,10 +64,10 @@
 }
 
 .brand img {
-  width: auto;
-  max-width: min(138px, 34vw);
+  display: block;
+  width: min(218px, 47vw);
+  max-width: 100%;
   height: auto;
-  max-height: 43px;
   object-fit: contain;
 }
 
@@ -80,7 +82,7 @@
   border-radius: 50%;
   padding: 0 4px;
   color: #fff;
-  background: var(--rose-dark);
+  background: var(--accent-dark);
   font-size: 9px;
   font-weight: 600;
 }
@@ -105,8 +107,8 @@
 }
 
 .desktop-nav a.active {
-  border-bottom-color: var(--rose-dark);
-  color: var(--rose-dark);
+  border-bottom-color: var(--accent-dark);
+  color: var(--accent-dark);
 }
 
 .mobile-only,
@@ -129,7 +131,7 @@
   gap: 12px;
   padding: 14px max(var(--page-gutter), calc((100% - 1100px) / 2));
   background: #fff;
-  box-shadow: 0 12px 25px #302b2814;
+  box-shadow: 0 12px 25px #25384514;
 }
 
 .search-bar > input {
@@ -220,7 +222,7 @@
 }
 
 .menu-drawer-bottom a {
-  color: var(--rose-dark);
+  color: var(--accent-dark);
   text-decoration: underline;
   text-underline-offset: 3px;
 }
@@ -367,7 +369,7 @@
 
 .drawer-full-cart-link {
   justify-self: center;
-  color: var(--rose-dark);
+  color: var(--accent-dark);
   font-size: 11px;
   text-decoration: underline;
   text-underline-offset: 3px;
@@ -385,7 +387,7 @@
 }
 
 .drawer-empty > svg {
-  color: var(--rose-dark);
+  color: var(--accent-dark);
 }
 
 .drawer-empty h3 {
@@ -406,7 +408,7 @@
   }
 
   .header-main {
-    min-height: 82px;
+    min-height: 98px;
     gap: 20px;
     padding: 0 var(--page-gutter);
   }
@@ -421,8 +423,7 @@
   }
 
   .brand img {
-    max-width: min(190px, 32vw);
-    max-height: 58px;
+    width: min(270px, 30vw);
   }
 
   .mobile-only,

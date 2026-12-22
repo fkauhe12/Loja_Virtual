@@ -2,7 +2,7 @@
   position: relative;
   height: clamp(220px, 41vw, 280px);
   overflow: hidden;
-  background: #b99080;
+  background: linear-gradient(118deg, #253845 0%, #455c66 52%, #aa9270 100%);
 }
 
 .hero > img {
@@ -67,7 +67,7 @@
 }
 
 .category-strip svg {
-  color: var(--rose-dark);
+  color: var(--accent-dark);
 }
 
 .section {
@@ -204,13 +204,18 @@
 }
 
 .product-name:hover {
-  color: var(--rose-dark);
+  color: var(--accent-dark);
 }
 
 .product-info > strong {
   margin-top: 2px;
   font-size: clamp(16px, 4.6vw, 20px);
   line-height: 1.25;
+}
+
+.product-info > .price-note {
+  color: var(--muted);
+  font-size: 10px;
 }
 
 .product-info small,
@@ -292,7 +297,7 @@
   height: 42px;
   flex: 0 0 auto;
   place-items: center;
-  color: var(--rose-dark);
+  color: var(--accent-dark);
 }
 
 .first-order-icon > svg:first-child {
@@ -402,7 +407,7 @@
 
 .footer-column a:hover,
 .footer-contact a:hover {
-  color: var(--rose-dark);
+  color: var(--accent-dark);
 }
 
 .newsletter {
@@ -497,7 +502,7 @@
 }
 
 .footer-contact svg {
-  color: var(--rose-dark);
+  color: var(--accent-dark);
 }
 
 .footer-bottom {
